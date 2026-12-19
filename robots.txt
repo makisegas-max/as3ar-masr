@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makisegas-max.github.io/as3ar-masr/sitemap.xml
+
+
